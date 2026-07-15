@@ -64,7 +64,7 @@ developer = Developer()
 
 ---
 
---## 🏗️ Architecture & Concepts
+## 🏗️ Architecture & Concepts
 
 ![OOP](https://img.shields.io/badge/OOP-Concepts-blue?style=for-the-badge)
 ![REST](https://img.shields.io/badge/REST-API-green?style=for-the-badge)
