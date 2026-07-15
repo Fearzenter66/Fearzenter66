@@ -152,12 +152,6 @@ More than **10 completed projects**, including:
 
 ---
 
-# 🏆 GitHub Trophies
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=Fearzenter66&theme=onedark&row=2&column=4)](https://github.com/ryo-ma/github-profile-trophy)
-
----
-
 # 🏆 Achievements
 
 <div align="center">
@@ -169,20 +163,6 @@ More than **10 completed projects**, including:
 📚 **Always learning new technologies**
 
 </div>
-
----
-
-# 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Fearzenter66/Fearzenter66/output/github-contribution-grid-snake.svg" />
-</p>
-
----
-
-# 🧠 LeetCode Stats
-
-![LeetCode Stats](https://leetcard.jacoblin.cool/Fearzenter66?theme=dark&font=baloo&ext=heatmap)
 
 ---
 
