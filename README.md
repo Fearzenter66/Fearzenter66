@@ -18,7 +18,7 @@ class Developer:
         self.main_language = "Python"
         self.coding_since = 2023
         self.born_year = 2001
-        self.sex = male
+        self.sex = "male"
 
     def interests(self):
         return [
